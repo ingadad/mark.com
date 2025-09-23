@@ -1,0 +1,46 @@
+#heading1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #ff8f1f;
+    font-size: 65px;
+}
+#heading{
+    font-family: impact;
+    font-size: 45px;
+    color:  red;
+}
+#heading3{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;
+    color:  greenyellow;
+}
+
+h1{
+    color:  white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+p{
+    color: #fff;
+}
+body{
+    background: linear-gradient(45deg, rgb(138, 143, 59) 25%, rgb(61, 61, 110) 60% );
+    background-size:  400% 400% ;
+    animation: gradientAnimation 10.5s ease infinite;
+}
+@keyframes gradientAnimation{
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+.button {
+  background-color: rgb(233, 233, 236);
+  color: rgb(245, 241, 241);
+  padding:10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 54px;
+}
+
+.button:hover {
+  background-color: rgb(100, 200, 34);
+  color: black;
+}
